@@ -19,9 +19,6 @@ commands to the motor driver.
 
 The motor driver controls the DC motors to adjust the robot's movement, allowing it to follow the path and navigate turns.
 
-## Circuit
-<img width="600" height="700" alt="image" src=""C:\Users\Jose\Downloads\robo.jpg""/>
-
 
 ## Features
 - Automatic line detection and tracking
