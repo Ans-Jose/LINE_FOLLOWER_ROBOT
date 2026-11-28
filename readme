@@ -1,0 +1,44 @@
+# Line Follower Robot 🤖
+
+## Overview
+The Line Follower Robot is an Arduino-based robotic system designed to detect and follow a predefined path using IR sensors.
+Developed as part of the EEE Project Competition, the project demonstrates basic concepts of robotics, sensor interfacing, and motor control.
+
+## Components Used
+- Arduino Uno
+- IR Sensors
+- Motor Driver Module (L293D)
+- DC Motors
+- Robot Chassis and Wheels
+- Battery Supply
+- Connecting Wires
+
+## Working Principle
+The robot uses IR sensors to detect the line on the surface. Based on the sensor inputs, the Arduino processes the signals and sends appropriate control
+commands to the motor driver.
+
+The motor driver controls the DC motors to adjust the robot's movement, allowing it to follow the path and navigate turns.
+
+## Circuit
+<img width="600" height="700" alt="image" src=""C:\Users\Jose\Downloads\robo.jpg""/>
+
+
+## Features
+- Automatic line detection and tracking
+- Smooth navigation through turns
+- Real-time sensor-based motor control
+
+## Technologies Used
+- Arduino
+- Embedded C/C++
+- Infrared Sensing
+- Motor Control
+
+## Learning Outcomes
+- Understanding IR sensor interfacing
+- Working with motor driver circuits
+- Implementing basic embedded control logic
+- Gaining hands-on experience in robotics
+
+## Project Context
+Developed as part of the EEE Project Competition, this project provided practical exposure to microcontroller-based systems and basic robotics.
