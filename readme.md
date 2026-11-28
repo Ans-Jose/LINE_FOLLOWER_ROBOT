@@ -87,7 +87,8 @@ void loop() {
   }
 }
 ```
-
+## Circuit
+<img width="600" height="700" alt="image" src="C:\Users\Jose\Downloads\robo.jpg"/>
 
 ## Features
 - Automatic line detection and tracking
